@@ -21,6 +21,7 @@ Software Engineering student at SMK Telkom Malang, currently focused on fullstac
 ## Tech Stack
 
 **Development**
+
 <p>
   <img src="https://img.shields.io/badge/HTML-1E293B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML">
   <img src="https://img.shields.io/badge/CSS-1E293B?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS">
@@ -45,6 +46,7 @@ Software Engineering student at SMK Telkom Malang, currently focused on fullstac
 </p>
 
 **Design and Tools**
+
 <p>
   <img src="https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -64,24 +66,24 @@ Software Engineering student at SMK Telkom Malang, currently focused on fullstac
 
 ## Current Focus
 
-| Area | What I am exploring |
-|------|---------------------|
-| **Frontend** | Building interactive, responsive interfaces with React and Next.js |
-| **Backend** | Learning Laravel, Docker, CI/CD pipelines, and GitHub Actions workflows |
-| **QA** | Exploring end-to-end testing with Playwright |
-| **Automation** | Exploring workflow automation pipelines with n8n |
+| Area           | What I am exploring                                                |
+| -------------- | ------------------------------------------------------------------ |
+| **Frontend**   | Building interactive, responsive interfaces with React and Next.js |
+| **Backend**    | Learning Go, Docker, CI/CD pipelines, and GitHub Actions workflows |
+| **QA**         | Exploring end-to-end testing with Playwright                       |
+| **Automation** | Exploring workflow automation pipelines with n8n                   |
 
 <br/>
 
 ## Featured Work
 
-| Project | Focus | Description |
-|---------|-------|-------------|
-| **SMK Telkom Malang Web** | School official website | Official school website. Contributed as frontend developer. Built with Next.js. |
-| [**urSpace**](https://github.com/HaikalArrasyid/urSpace) | Coworking space platform | Booking platform with schedule validation and QR code e-tickets. Built with Next.js and Laravel. |
-| [**Taskflow**](https://github.com/HaikalArrasyid/taskflow_frontend) | Task management app | Scalable task manager with dynamic workflows and user permissions. Built with Next.js and NestJS. |
-| [**OpenTDB Quiz**](https://github.com/HaikalArrasyid/quizapp-opentdb) | Interactive quiz app | Quiz app with timer countdown and client-side state persistence. Built with React. |
-| [**Portfolio Website**](https://github.com/HaikalArrasyid/web-porto) | Personal portfolio | Personal website showcasing projects, photography, and videography. Built with Next.js. |
+| Project                                                               | Focus                    | Description                                                                                          |
+| --------------------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------------------------------------- |
+| **SMK Telkom Malang Web**                                             | School official website  | Official school website. Contributed as frontend developer and asset specialist. Built with Next.js. |
+| [**urSpace**](https://github.com/HaikalArrasyid/urSpace)              | Coworking space platform | Booking platform with schedule validation and QR code e-tickets. Built with Next.js and Laravel.     |
+| [**Taskflow**](https://github.com/HaikalArrasyid/taskflow_frontend)   | Task management app      | Scalable task manager with dynamic workflows and user permissions. Built with Next.js and NestJS.    |
+| [**OpenTDB Quiz**](https://github.com/HaikalArrasyid/quizapp-opentdb) | Interactive quiz app     | Quiz app with timer countdown and client-side state persistence. Built with React.                   |
+| [**Portfolio Website**](https://github.com/HaikalArrasyid/web-porto)  | Personal portfolio       | Personal website showcasing projects, photography, and videography. Built with Next.js.              |
 
 ---
 
