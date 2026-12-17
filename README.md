@@ -3,7 +3,7 @@
 
 <br/>
 
-Software Engineering student at SMK Telkom Malang, currently focused on fullstack web development with Next.js and NestJS, with basic knowledge in Laravel. Growing up and learning in the era of AI, I actively integrate AI tools into my development workflow to build and ship products more efficiently. Enjoys building things from scratch, collaborating with teams, and shipping real products. Also has some experience in photography and videography.
+Software Engineering student at SMK Telkom Malang, currently focused on fullstack web development with Next.js and Go, with basic knowledge in Laravel. Growing up and learning in the era of AI, I actively integrate AI tools into my development workflow to build and ship products more efficiently. Enjoys building things from scratch, collaborating with teams, and shipping real products. Also has some experience in photography and videography.
 
 <p align="center">
   <div align="center">
